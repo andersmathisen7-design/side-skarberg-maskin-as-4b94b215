@@ -1,0 +1,25 @@
+{
+  "name": "Skårberg Maskin AS",
+  "short_name": "Skårberg",
+  "description": "Skårberg Maskin tar gravearbeid, masseflytting og klargjøring av tomter i Atrå. Send oss en e-post og fortell om jobben.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4d5f24",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
